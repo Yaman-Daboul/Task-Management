@@ -1,37 +1,38 @@
-[task_management_api_documentation.md](https://github.com/user-attachments/files/34803553/task_management_api_documentation.md)
-# 📋 Task Management API (Laravel)
+# 📋 Task Management API (Laravel & Docker)
 
-A robust and RESTful Task Management API built with **Laravel** and secured using **Laravel Sanctum**. This backend service allows users to register, manage their profiles, organize tasks into categories, mark favorite tasks, and filter or sort their workload efficiently.
+A robust and RESTful Task Management API built with Laravel, secured using Laravel Sanctum, and fully containerized with **Docker & Docker Compose** for a seamless development experience.
 
 ---
 
 ## 🚀 Features
 
-- **Authentication & Authorization**: Secure user registration, login, and logout powered by **Laravel Sanctum** (Bearer Token).
-- **User & Profile Management**: Complete CRUD operations for user profiles and user-specific task/profile retrieval.
-- **Task Management**: Create, read, update, and delete tasks with custom ordering and administrative global view (`checkUser` middleware).
-- **Categorization System**: Organize tasks by assigning multiple categories to tasks and filtering tasks by category.
-- **Favorites System**: Easily bookmark/unbookmark important tasks and retrieve a dedicated list of favorite tasks.
-- **Ready-to-Use API Collection**: Pre-configured **Thunder Client** collection included for instant testing.
+- **Authentication & Authorization:** Secure user registration, login, and logout powered by Laravel Sanctum (Bearer Token).
+- **User & Profile Management:** Complete CRUD operations for user profiles and user-specific task/profile retrieval.
+- **Task Management:** Create, read, update, and delete tasks with custom ordering and administrative global view (`checkUser` middleware).
+- **Categorization System:** Organize tasks by assigning multiple categories to tasks and filtering tasks by category.
+- **Favorites System:** Easily bookmark/unbookmark important tasks and retrieve a dedicated list of favorite tasks.
+- **Containerized Environment:** Pre-configured with Docker Compose supporting MySQL 8.0 and phpMyAdmin.
+- **Ready-to-Use API Collection:** Pre-configured Thunder Client collection included for instant testing.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Framework**: Laravel (PHP)
-- **Authentication**: Laravel Sanctum
-- **Database**: MySQL / PostgreSQL / SQLite
-- **API Testing**: Thunder Client (VS Code Extension)
+- **Framework:** Laravel (PHP)
+- **Containerization:** Docker & Docker Compose (MySQL 8.0 & phpMyAdmin)
+- **Authentication:** Laravel Sanctum
+- **API Testing:** Thunder Client (VS Code Extension)
 
 ---
 
-## ⚙️ Installation & Setup
+## ⚙️ Installation & Setup (Docker Guide)
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
-   ```
+Follow these steps to set up and run the project locally using Docker:
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/Yaman-daboul/Task-Management.git](https://github.com/Yaman-daboul/Task-Management.git)
+cd your-repo-name
 
 2. **Install PHP dependencies:**
    ```bash
@@ -58,7 +59,7 @@ A robust and RESTful Task Management API built with **Laravel** and secured usin
    ```bash
    php artisan serve
    ```
-   The API will be available at: `http://127.0.0.1:8000/api`
+   The API will be available at: `http://127.0.0.1:8080/api`
 
 ---
 
